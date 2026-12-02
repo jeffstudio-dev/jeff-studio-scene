@@ -59,7 +59,7 @@ Install only `addons/hd2d_scene_tools` into an existing Godot project and enable
 
 | 微信：Jeff Studio 内测群 / WeChat | QQ 二群：Jeff Studio 插件 / QQ group 2 |
 | :---: | :---: |
-| [<img src="community/jeff-studio-wechat-20261123.png" alt="Jeff Studio 内测群微信二维码 / WeChat group QR code" width="300">](community/jeff-studio-wechat-20261123.png) | 一群已满，请在 QQ 中搜索二群群号加入。<br>Group 1 is full. Search for group 2 in QQ. |
-| 原图注明：**11 月 30 日前有效**。/ Valid before **November 30**, as stated in the image. | 二群群号 / Group 2: **679543950** |
+| [<img src="community/jeff-studio-wechat-20261129.png" alt="Jeff Studio 内测群微信二维码 / WeChat group QR code" width="300">](community/jeff-studio-wechat-20261129.png) | [<img src="community/jeff-studio-qq2-20261201.jpg" alt="Jeff Studio 二群 QQ 二维码，群号 679543950 / QQ group 2 QR code" width="300">](community/jeff-studio-qq2-20261201.jpg) |
+| 原图注明：**12 月 6 日前有效**。/ Valid before **December 6**, as stated in the image. | 一群已满，二群群号 / Group 1 is full. Group 2: **679543950** |
 
 点击图片查看原图。/ Click an image to view the original at full resolution.
